@@ -1,12 +1,8 @@
-- 👋 Hi, I’m @AlamgirNil
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi, I'm Alamgir
 
-<!---
-AlamgirNil/AlamgirNil is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+A beginner developer from Bangladesh, learning by contributing to open source.
+
+- Currently learning: Python, Git, and writing tests
+- Familiar with: Python, Shell
+- Looking for: good first issues in Python projects
+- Goal: make 100 useful contributions to open source this year
